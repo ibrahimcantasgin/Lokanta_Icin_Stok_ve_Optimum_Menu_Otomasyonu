@@ -1,0 +1,31 @@
+tarif_id,kategori,tarif_adi,malzemeler
+C01,CORBA,Kremalı Mantar Çorbası,krema:1000;mantar:1500;tereyagi:500;sut:1500;un:400;sogan:400;tuz_baharat:50
+C02,CORBA,Kremalı Brokoli Çorbası,brokoli:2000;krema:800;sut:1500;tereyagi:350;un:300;sogan:400;tuz_baharat:50
+C03,CORBA,Domates Çorbası (Kaşarlı),domates:2500;kasar_peyniri:400;tereyagi:300;sut:1000;un:300;domates_salcasi:200;tuz_baharat:50
+C04,CORBA,Tavuk Suyu Şehriye Çorbası,tavuk_gogsu:1500;tereyagi:200;sehriye:800;un:200;limon:300;tuz_baharat:50
+C05,CORBA,Yayla Çorbası,yogurt:2000;tereyagi:250;pirinc:600;un:200;yumurta:150;tuz_baharat:50
+C06,CORBA,Sebzeli Kabak Çorbası,kabak:2200;sut:1200;havuc:500;sogan:400;zeytinyagi:200;tuz_baharat:50
+C07,CORBA,Kırmızı Mercimek Çorbası,tereyagi:200;kirmizi_mercimek:2000;sogan:600;patates:500;havuc:400;un:150;tuz_baharat:50
+C08,CORBA,Yeşil Mercimekli Şehriye Çorbası,yesil_mercimek:1500;sehriye:600;sogan:500;domates_salcasi:200;aycicek_yagi:250;tuz_baharat:50
+C09,CORBA,Ezogelin Çorbası,kirmizi_mercimek:1800;bulgur:400;pirinc:300;domates_salcasi:250;sogan:500;taze_nane:100
+C10,CORBA,Kelle Paça Çorbası,kuzu_kelle:4000;sarimsak:200;un:300;yogurt:500
+A01,ANA,Hünkâr Beğendi,dana_kusbasi:5000;tereyagi:1000;patlican:3500;kasar_peyniri:600;sut:2000;domates:1000;sogan:600;un:300;tuz_baharat:80
+A02,ANA,Orman Kebabı,dana_kusbasi:4500;tereyagi:400;patates:2000;havuc:1000;bezelye:1000;sogan:600;domates_salcasi:250;tuz_baharat:80
+A03,ANA,Karnıyarık,kiyma:3000;patlican:3500;domates:1500;biber_kapya:600;sogan:800;aycicek_yagi:1000;sarimsak:100;tuz_baharat:70
+A04,ANA,Kıymalı Ispanak Graten,kiyma:2200;ispanak:3000;kasar_peyniri:500;sut:1000;tereyagi:250;sogan:600;un:200;tuz_baharat:60
+A05,ANA,Kremalı Mantarlı Tavuk Sote,tavuk_gogsu:4500;krema:800;mantar:1200;tereyagi:300;biber_kapya:500;sogan:500;sarimsak:100;tuz_baharat:60
+A06,ANA,Fırında Kaşarlı Tavuk Güveç,tavuk_gogsu:4000;kasar_peyniri:500;domates:1500;biber_kapya:800;patates:2000;sogan:600;zeytinyagi:400;tuz_baharat:60
+A07,ANA,Etli Nohut Yemeği,dana_kusbasi:1800;tereyagi:250;nohut:3000;sogan:700;domates_salcasi:300;biber_salcasi:100;tuz_baharat:60
+A08,ANA,Etli Kuru Fasulye,dana_kusbasi:1500;tereyagi:300;kuru_fasulye:3000;sogan:800;domates_salcasi:350;tuz_baharat:70
+A09,ANA,Fırında Soslu Tavuk But,tavuk_but:4500;patates:2500;domates:1200;biber_kapya:600;yogurt:600;biber_salcasi:200;zeytinyagi:350;tuz_baharat:70
+A10,ANA,Fırın Balık Buğulama,balik_fileto:2500;patates:1500;domates:1000;limon:500;zeytinyagi:300
+Y01,YAN,Kremalı Mantarlı Makarna,krema:1200;mantar:1800;kasar_peyniri:400;tereyagi:100;makarna:2500;sarimsak:80;tuz_baharat:50
+Y02,YAN,Kaşarlı Patates Graten,krema:1000;kasar_peyniri:600;tereyagi:150;sut:1000;patates:3500;tuz_baharat:50
+Y03,YAN,Ispanaklı Beyaz Peynirli Kol Böreği,ispanak:2500;beyaz_peynir:1200;yogurt:800;sut:600;yufka:2000;yumurta:300;aycicek_yagi:400
+Y04,YAN,Fırında Beşamel Soslu Karnabahar,karnabahar:2400;sut:1500;kasar_peyniri:400;tereyagi:200;un:250;tuz_baharat:50
+Y05,YAN,Yoğurtlu Ispanak Kavurma,ispanak:2500;yogurt:1500;sogan:600;zeytinyagi:300;sarimsak:80;tuz_baharat:40
+Y06,YAN,Sarımsaklı Haydari,yogurt:2200;beyaz_peynir:600;tereyagi:100;sarimsak:60;zeytinyagi:150;tuz_baharat:30
+Y07,YAN,Yoğurtlu Kabak Mücver,kabak:2500;beyaz_peynir:800;yogurt:1000;yumurta:400;un:500;maydanoz:150;aycicek_yagi:600;tuz_baharat:40
+Y08,YAN,Tereyağlı Şehriyeli Pirinç Pilavı,tereyagi:450;pirinc:2800;sehriye:400;aycicek_yagi:200;tuz_baharat:40
+Y09,YAN,Domatesli Köz Biberli Bulgur Pilavı,domates:1200;biber_kapya:700;bulgur:2800;sogan:500;zeytinyagi:300;domates_salcasi:150;tuz_baharat:40
+Y10,YAN,Fesleğenli Domates Soslu Makarna,makarna:2500;domates:1500;taze_feslegen:150;zeytinyagi:250;sarimsak:60

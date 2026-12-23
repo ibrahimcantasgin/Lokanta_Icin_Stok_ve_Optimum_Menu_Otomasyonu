@@ -1,0 +1,69 @@
+lot_id,malzeme_kodu,gorunen_ad,stok_miktar,min_esik,birim,fiyat_tl_kg,days_left
+S001,taze_feslegen,Taze Fesleğen,350,150,g,190,-4
+S002,taze_nane,Taze Nane,450,200,g,130,-2
+S003,balik_fileto,Balık Fileto,2800,1500,g,540,-1
+S004,kuzu_pirzola,Kuzu Pirzola,2200,1200,g,780,-3
+S005,tereyagi,Tereyağı,600,1000,g,440,0
+S006,tereyagi,Tereyağı,500,1000,g,410,2
+S007,tereyagi,Tereyağı,400,1000,g,390,10
+S008,krema,Sıvı Krema,700,1200,ml,260,0
+S009,krema,Sıvı Krema,600,1200,ml,240,2
+S010,krema,Sıvı Krema,300,1200,ml,225,9
+S011,dana_kusbasi,Dana Kuşbaşı,2200,2500,g,690,0
+S012,dana_kusbasi,Dana Kuşbaşı,2000,2500,g,660,2
+S013,dana_kusbasi,Dana Kuşbaşı,1200,2500,g,630,8
+S014,tavuk_gogsu,Tavuk Göğsü,2400,2200,g,245,0
+S015,tavuk_gogsu,Tavuk Göğsü,2000,2200,g,225,2
+S016,tavuk_gogsu,Tavuk Göğsü,1400,2200,g,210,10
+S017,kasar_peyniri,Kaşar Peyniri,500,900,g,380,0
+S018,kasar_peyniri,Kaşar Peyniri,450,900,g,355,2
+S019,kasar_peyniri,Kaşar Peyniri,350,900,g,335,12
+S020,sut,Süt,2200,2000,ml,54,0
+S021,sut,Süt,2300,2000,ml,50,2
+S022,kiyma,Dana Kıyma,1800,1800,g,610,0
+S023,kiyma,Dana Kıyma,1700,1800,g,580,2
+S024,mantar,Kültür Mantarı,1200,1000,g,175,1
+S025,mantar,Kültür Mantarı,1000,1000,g,155,3
+S026,brokoli,Brokoli,2600,1000,g,105,1
+S027,ispanak,Ispanak,3600,1500,g,75,1
+S028,yogurt,Yoğurt,4200,1500,g,85,1
+S029,tavuk_but,Tavuk But,4800,2000,g,195,1
+S030,domates,Domates,5200,2000,g,65,2
+S031,kabak,Sakız Kabağı,3400,1200,g,58,2
+S032,beyaz_peynir,Beyaz Peynir,2000,800,g,295,2
+S033,biber_kapya,Kapya Biber,2200,800,g,95,2
+S034,karnabahar,Karnabahar,2800,1000,g,68,3
+S035,patlican,Patlıcan,4400,1500,g,74,3
+S036,labne,Labne Peyniri,900,600,g,270,1
+S037,kuzu_kusbasi,Kuzu Kuşbaşı,3200,1500,g,760,1
+S038,maydanoz,Maydanoz,180,250,g,85,4
+S039,dereotu,Dereotu,120,200,g,90,4
+S040,limon,Limon,500,800,g,48,7
+S041,sarimsak,Sarımsak,250,400,g,185,18
+S042,biber_salcasi,Biber Salçası,350,500,g,145,80
+S043,taze_zencefil,Taze Zencefil,100,250,g,220,6
+S044,yesil_biber,Yeşil Biber,2000,700,g,78,5
+S045,yufka,Yufka,3200,1000,g,115,5
+S046,salatalik,Salatalık,2500,1000,g,46,6
+S047,kirmizi_lahana,Kırmızı Lahana,2000,800,g,42,7
+S048,yumurta,Yumurta,2000,800,g,125,9
+S049,havuc,Havuç,4600,1500,g,32,10
+S050,kereviz,Kereviz,1800,600,g,72,11
+S051,sogan,Kuru Soğan,9500,3000,g,22,12
+S052,patates,Patates,12500,4000,g,26,15
+S053,taze_fasulye,Taze Fasulye,3600,1200,g,112,28
+S054,bezelye,Bezelye,3600,1200,g,82,42
+S055,misir,Konserve Mısır,2200,600,g,92,60
+S056,domates_salcasi,Domates Salçası,3600,1000,g,98,90
+S057,un,Buğday Unu,12000,3000,g,29,120
+S058,aycicek_yagi,Ayçiçek Yağı,7500,2000,ml,88,150
+S059,bulgur,Pilavlık Bulgur,8200,2500,g,42,180
+S060,zeytinyagi,Zeytinyağı,4800,1500,ml,330,180
+S061,pirinc,Baldo Pirinç,9200,3000,g,68,200
+S062,kirmizi_mercimek,Kırmızı Mercimek,6800,2000,g,56,210
+S063,yesil_mercimek,Yeşil Mercimek,4200,1500,g,72,220
+S064,kuru_fasulye,Kuru Fasulye,5600,2000,g,88,240
+S065,nohut,Nohut,5600,2000,g,78,240
+S066,sehriye,Arpa Şehriye,3600,1000,g,52,250
+S067,makarna,Makarna,7500,2000,g,48,300
+S068,tuz_baharat,Tuz ve Baharat,2600,600,g,155,365

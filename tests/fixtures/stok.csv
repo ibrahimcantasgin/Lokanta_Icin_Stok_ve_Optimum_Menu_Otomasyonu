@@ -1,0 +1,51 @@
+lot_id,malzeme_kodu,gorunen_ad,stok_miktar,min_esik,birim,fiyat_tl_kg,days_left
+L001,taze_feslegen,Taze Fesleğen,300,150,g,180,-3
+L002,taze_nane,Taze Nane,400,200,g,120,-2
+L003,balik_fileto,Balık Fileto,3000,1500,g,500,-1
+L004,sut,Süt,4500,2000,ml,50,0
+L005,brokoli,Brokoli,2800,1000,g,95,1
+L006,ispanak,Ispanak,3500,1500,g,70,1
+L007,kiyma,Dana Kıyma,3500,1500,g,580,1
+L008,krema,Sıvı Krema,1500,1000,ml,240,1
+L009,mantar,Kültür Mantarı,2200,1000,g,160,1
+L010,tavuk_gogsu,Tavuk Göğsü,5500,2000,g,220,1
+L011,yogurt,Yoğurt,4000,1500,g,80,1
+L012,dana_kusbasi,Dana Kuşbaşı,5500,2000,g,650,2
+L013,domates,Domates,5000,2000,g,60,2
+L014,kabak,Sakız Kabağı,3200,1200,g,55,2
+L015,kasar_peyniri,Kaşar Peyniri,1200,800,g,350,2
+L016,tavuk_but,Tavuk But,4800,2000,g,190,2
+L017,tereyagi,Tereyağı,1400,800,g,400,2
+L018,beyaz_peynir,Beyaz Peynir,1800,700,g,280,3
+L019,biber_kapya,Kapya Biber,2000,800,g,90,3
+L020,karnabahar,Karnabahar,2600,1000,g,65,3
+L021,patlican,Patlıcan,4200,1500,g,70,3
+L022,maydanoz,Maydanoz,200,250,g,80,4
+L023,yesil_biber,Yeşil Biber,1800,700,g,75,5
+L024,yufka,Yufka,3000,1000,g,110,5
+L025,salatalik,Salatalık,2500,1000,g,45,6
+L026,kirmizi_lahana,Kırmızı Lahana,2000,800,g,40,7
+L027,limon,Limon,2000,800,g,45,8
+L028,yumurta,Yumurta,1800,800,g,120,9
+L029,havuc,Havuç,4500,1500,g,30,10
+L030,kereviz,Kereviz,1600,600,g,70,10
+L031,sogan,Kuru Soğan,9000,3000,g,20,12
+L032,patates,Patates,12000,4000,g,25,15
+L033,sarimsak,Sarımsak,900,300,g,180,20
+L034,taze_fasulye,Taze Fasulye,3500,1200,g,110,30
+L035,bezelye,Bezelye,3500,1200,g,80,45
+L036,misir,Konserve Mısır,2000,600,g,90,60
+L037,biber_salcasi,Biber Salçası,1500,500,g,140,85
+L038,domates_salcasi,Domates Salçası,3500,1000,g,95,90
+L039,un,Buğday Unu,12000,3000,g,28,120
+L040,aycicek_yagi,Ayçiçek Yağı,7000,2000,ml,85,150
+L041,bulgur,Pilavlık Bulgur,8000,2500,g,40,180
+L042,zeytinyagi,Zeytinyağı,4500,1500,ml,320,180
+L043,pirinc,Baldo Pirinç,9000,3000,g,65,200
+L044,kirmizi_mercimek,Kırmızı Mercimek,6500,2000,g,55,210
+L045,yesil_mercimek,Yeşil Mercimek,4000,1500,g,70,220
+L046,kuru_fasulye,Kuru Fasulye,5500,2000,g,85,240
+L047,nohut,Nohut,5500,2000,g,75,240
+L048,sehriye,Arpa Şehriye,3500,1000,g,50,250
+L049,makarna,Makarna,7000,2000,g,45,300
+L050,tuz_baharat,Tuz ve Baharat,2500,600,g,150,365
